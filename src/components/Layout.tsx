@@ -38,7 +38,7 @@ export function Layout() {
             <img src="/assets/logo.png" alt="Too Fit Fitness" className="block h-12 w-auto brightness-[1.7] saturate-[1.1] md:h-[58px]" />
           </Link>
 
-          <nav aria-label="Main" className="hidden gap-1.5 md:flex">
+          <nav aria-label="Main" className="ml-auto hidden gap-1.5 md:flex">
             {nav.map((n) => (
               <NavLink
                 key={n.to}
