@@ -1,6 +1,5 @@
 import { Link } from 'react-router'
 import { aboutText, certifications, heroText, specialties, trainingTypes } from '../data/content'
-import { Marquee } from '../components/Marquee'
 import { Reveal } from '../components/Reveal'
 import { Testimonials } from '../components/Testimonials'
 import { ButtonLink, buttonClass } from '../components/ui'
@@ -49,8 +48,6 @@ export function Home() {
           </Reveal>
         </div>
       </section>
-
-      <Marquee />
 
       <section className="bg-band text-cream">
         <div className="container-site flex flex-col gap-11 py-24">
